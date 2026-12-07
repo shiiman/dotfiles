@@ -3,12 +3,12 @@
 
 [tools]
 go = "1.26.11"
-node = "26.13.1"
+node = "26.14.0"
 pnpm = "10.34.9"
 python = "3.14.10"
 terraform = "1.14.9"
 terragrunt = "0.99.5"
-uv = "0.13.10"
+uv = "0.13.13"
 
 [settings]
 # 実験的機能を無効化
