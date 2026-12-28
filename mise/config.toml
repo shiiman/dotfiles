@@ -2,13 +2,13 @@
 # https://mise.jdx.dev/configuration.html
 
 [tools]
-go = "1.26.11"
-node = "26.13.1"
-pnpm = "10.34.9"
-python = "3.14.10"
+go = "1.26.12"
+node = "26.15.1"
+pnpm = "10.34.10"
+python = "3.14.11"
 terraform = "1.14.9"
 terragrunt = "0.99.5"
-uv = "0.13.9"
+uv = "0.13.17"
 
 [settings]
 # 実験的機能を無効化
